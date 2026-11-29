@@ -2,6 +2,13 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul complet al versiunilor anterioare este în secțiunea „Istoric / Changelog” din [README.ro.md](README.ro.md).
 
+## 2.5.0 — 2026-11-29
+
+- Nou: **import de întrebări din Markdown** (`.md`, fișier sau text lipit): `# Titlu`, apoi `## întrebare`, răspunsuri `- [x] corect` / `- [ ] greșit`, `> explicație`, opțional `tip:`, `timp:`, `puncte:`, `toleranta:`; tipul se deduce când lipsește. Întrebările fără răspuns corect sunt sărite și numărate. Butonul „Descarcă șablonul Markdown” (șablonul se reimportă integral). CSV și JSON merg ca înainte.
+- Nou: **temă cu contrast ridicat pentru proiector** (Setări → „Contrast ridicat”): fundal negru, text alb, culori de răspuns închise cu text alb (7,8 / 9,6 / 7,8 / 7,9 : 1, calculat în test), margini groase, focus galben; se păstrează între sesiuni; comutatorul se poate folosi de la tastatură.
+- Teste: `tests/v25.test.mjs` (29 de verificări). Șase limbi (fr, it, es, pt, de, hu) pentru textele noi sunt asistate de AI.
+- Neschimbat/necontrolat: exportul/importul bibliotecii ca fișier JSON („Salvează tot”/„Importă”) și modul „Joc live local” prin P2P existau deja (testul `tests/live.test.mjs`); n-am verificat contrastul pe un proiector real, doar prin calcul.
+
 ## 2.4.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
