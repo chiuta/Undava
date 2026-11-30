@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "undava",
   "name": "Undava",
-  "version": "2.4.3",
-  "updated": "2026-11-22",
+  "version": "2.4.4",
+  "updated": "2026-11-30",
   "description": "Quiz fara frontiere — joc de tip Kahoot, single-file, offline, fara conturi, fara reclame, fara telemetrie.",
   "egress": [],
   "permissions": [
@@ -15,8 +15,8 @@
   "storageKeys": [
     "undava.quiz_v1"
   ],
-  "sizeBytes": 1050261,
-  "sha256": "d3e89a9e0aac8d4be7fd1fa6807cbc862f26cf4b58daa56447a4805c58f42c2a",
+  "sizeBytes": 1072141,
+  "sha256": "8c355570a41a86c735c877ac2c874439da82fff4021354f53b8244eae64665ee",
   "csp": {
     "present": true,
     "directives": {
@@ -73,7 +73,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.1",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
