@@ -56,7 +56,7 @@ Scarica `index.html` e aprilo nel browser; l'edizione statica funziona senza int
 
 ## Licenza
 
-MIT — vedi il file LICENSE
+Apache-2.0 — vedi il file LICENSE
 
 ## Marchi
 

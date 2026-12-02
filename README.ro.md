@@ -63,7 +63,7 @@ Descarcă `index.html` și deschide-l în browser; ediția statică funcționeaz
 
 ## Licență
 
-MIT — vezi fișierul LICENSE
+Apache-2.0 — vezi fișierul LICENSE
 
 ## Mărci
 

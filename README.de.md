@@ -56,7 +56,7 @@ Lade `index.html` herunter und öffne sie im Browser; die statische Edition funk
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE
+Apache-2.0 — siehe Datei LICENSE
 
 ## Marken
 

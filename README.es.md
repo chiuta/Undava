@@ -56,7 +56,7 @@ Descarga `index.html` y ábrelo en un navegador; la edición estática funciona 
 
 ## Licencia
 
-MIT — consulta el archivo LICENSE
+Apache-2.0 — consulta el archivo LICENSE
 
 ## Marcas
 
