@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://undava.chiuta.ro/sitemap.xml
