@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
-**Version:** 2.4.5 · **Zuletzt aktualisiert:** 2026-12-13
+**Version:** 2.5.0 · **Zuletzt aktualisiert:** 2026-12-13
 
 **Status:** stabil · **Offline:** vollständig
 
@@ -21,6 +21,7 @@ Undava ist ein Quizspiel: Du erstellst eigene Quizze und spielst allein oder mit
 ## Funktionen
 
 - **Spielen:** Quizbibliothek (mit Demo-Quizzen), Suche und Sortierung (Standard, Name A-Z, Anzahl Fragen), Spielmodi **Solo** und **Reihum** (mehrere Spieler auf demselben Gerät), Mischen von Fragen und Antworten, Rückblick auf die Antworten am Ende.
+- Barrierefreiheit: Im Solo-Modus wird das Ergebnis (richtig / falsch / Zeit abgelaufen) Screenreadern angesagt, und der Tastaturfokus liegt auf „Weiter“, sodass `Enter` fortfährt.
 - **Persönlicher Rekord** pro Quiz (Solo-Modus): Das beste Ergebnis wird lokal gespeichert und erscheint auf der Quizkarte; am Ende erscheint „Neuer Rekord!“, wenn du ihn übertriffst, und die Schaltfläche **Fehler wiederholen** spielt nur die falsch beantworteten Fragen erneut (ohne den Rekord zu ändern).
 - **Erstellen:** Quiz-Editor mit Titel und Beschreibung, vier Fragetypen — Multiple Choice (4 Antworten), Wahr / Falsch, Freie Antwort (mit akzeptierten Varianten), Numerisch (mit Toleranz) —, Standard- oder Doppelpunkte, Dauer pro Frage, Duplizieren von Fragen.
 - **Importieren / Exportieren** von Quizzen als JSON-Dateien („Exportieren“, „Alle speichern“, „Importieren“), Drucken.

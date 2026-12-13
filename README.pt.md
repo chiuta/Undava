@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versão:** 2.4.5 · **Última atualização:** 2026-12-13
+**Versão:** 2.5.0 · **Última atualização:** 2026-12-13
 
 **Estado:** estável · **Offline:** completo
 
@@ -21,6 +21,7 @@ O Undava é um jogo de quiz: crias os teus próprios quizzes e jogas sozinho ou 
 ## Funcionalidades
 
 - **Jogar:** biblioteca de quizzes (com quizzes de demonstração), pesquisa e ordenação (Predefinição, Nome A-Z, N.º de perguntas), modos de jogo **Solo** e **À vez** (vários jogadores no mesmo dispositivo), mistura das perguntas e das opções, revisão das respostas no fim.
+- Acessibilidade: no modo Solo o veredicto (certo / errado / tempo esgotado) é anunciado aos leitores de ecrã e o foco do teclado chega ao botão Continuar, pelo que `Enter` avança.
 - **Recorde pessoal** por quiz (modo Solo): a melhor pontuação é guardada localmente e aparece no cartão do quiz; no fim aparece «Novo recorde!» quando o superas, e o botão **Repetir os erros** repõe apenas as perguntas em que erraste (sem alterar o recorde).
 - **Criar:** editor de quizzes com título e descrição, quatro tipos de perguntas — Escolha múltipla (4 opções), Verdadeiro / Falso, Resposta livre (com variantes aceites), Numérica (com tolerância) —, pontuação Padrão ou Dupla, duração por pergunta, duplicação de perguntas.
 - **Importar / Exportar** quizzes como ficheiros JSON («Exportar», «Guardar todos», «Importar»), impressão.

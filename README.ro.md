@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.4.5 · **Ultima actualizare:** 2026-12-13
+**Versiune:** 2.5.0 · **Ultima actualizare:** 2026-12-13
 
 **Stare:** stabil · **Offline:** complet
 
@@ -21,6 +21,7 @@ Undava este un joc de quiz: creezi propriile quiz-uri și joci singur sau cu pri
 ## Funcții
 
 - **Joacă:** bibliotecă de quiz-uri (cu quiz-uri demonstrative), căutare și sortare (Implicit, Nume A-Z, Nr. întrebări), moduri de joc **Solo** și **Pe rând** (mai mulți jucători pe același dispozitiv), amestecarea întrebărilor și a variantelor, recapitulare a răspunsurilor la final.
+- Accesibilitate: în modul Solo verdictul (corect / greșit / timp expirat) este anunțat cititoarelor de ecran, iar focusul tastaturii ajunge pe butonul Continuă, deci `Enter` merge mai departe.
 - **Record personal** pe quiz (modul Solo): cel mai bun scor este salvat local și apare pe cardul quiz-ului; la final apare „Record nou!” când îl depășești, iar butonul **Repetă greșelile** reia doar întrebările la care ai greșit (fără a modifica recordul).
 - **Creează:** editor de quiz cu titlu și descriere, patru tipuri de întrebări — Grilă (4 variante), Adevărat / Fals, Răspuns liber (cu variante acceptate), Numeric (cu toleranță) —, punctaj Standard sau Dublu, durată per întrebare, duplicarea întrebărilor.
 - **Importă / Exportă** quiz-uri ca fișiere JSON („Exportă”, „Salvează toate”, „Importă”), printare.

@@ -2,6 +2,11 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul complet al versiunilor anterioare este în secțiunea „Istoric / Changelog” din [README.ro.md](README.ro.md).
 
+## 2.5.0 — 2026-12-13
+
+- Accesibilitate: verdictul din modul Solo este anunțat printr-o regiune live (`role="status"`), «Continuă» primește focus după răspuns, iar `Enter` trece mai departe.
+- Test nou: `tests/a11y.test.mjs` (paritate i18n pe 8 limbi, anunț, focus).
+
 ## 2.4.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

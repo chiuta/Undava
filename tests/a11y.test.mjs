@@ -1,0 +1,25 @@
+// Undava 2.5.0 — accesibilitate: verdict anunțat (regiune live), focus pe «Continuă», paritate i18n. Rulare: PW_ROOT=…/package.json node tests/a11y.test.mjs
+import {createRequire} from "module"; import {fileURLToPath} from "url"; import path from "path";
+const require = createRequire(process.env.PW_ROOT || import.meta.url); const {chromium} = require("playwright");
+const here = path.dirname(fileURLToPath(import.meta.url)); const URL_ = "file://" + path.resolve(here, "../index.html");
+let ok = 0, bad = 0; const check = (n, c, x) => { if (c) { ok++; console.log("  ok  " + n); } else { bad++; console.log("FAIL  " + n + (x !== undefined ? "  -> " + JSON.stringify(x) : "")); } };
+const b = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined, args: ["--no-sandbox"]});
+const ctx = await b.newContext({viewport: {width: 1100, height: 800}}); const reqs = [];
+await ctx.route(/^https?:/, r => { reqs.push(r.request().url()); r.abort(); });
+const p = await ctx.newPage(); const errs = []; p.on("pageerror", e => errs.push(String(e)));
+await p.goto(URL_); await p.waitForTimeout(1200);
+const par = await p.evaluate(() => { const L = ["ro","en","fr","it","es","pt","de","hu"], en = Object.keys(I18N.en), out = {};
+  L.forEach(l => { const ks = Object.keys(I18N[l] || {}); out[l] = {missing: en.filter(k => !(k in I18N[l])).slice(0, 5), empty: ks.filter(k => I18N[l][k] === "").slice(0, 5)}; }); return out; });
+for (const l of Object.keys(par)) check("i18n " + l + ": toate cheile din en, fără șiruri goale", par[l].missing.length === 0 && par[l].empty.length === 0, par[l]);
+await p.evaluate(() => { state.lang = "en"; openSetup("s_general"); startGame(); });
+await p.waitForFunction(() => state.play && state.play.phase === "question", null, {timeout: 8000});
+await p.evaluate(() => { const q = curQuestion(); const i = q.type === "type" || q.type === "num" ? -1 : 0; if (i >= 0) pressAnswer(i); else submitTextAnswer("x"); });
+await p.waitForFunction(() => state.play.phase === "reveal", null, {timeout: 6000});
+await p.waitForTimeout(200);
+check("regiune live creată și completată", (await p.textContent("#sr-live")).length > 0, await p.textContent("#sr-live").catch(() => null));
+check("regiunea are role=status", await p.getAttribute("#sr-live", "role") === "status");
+check("«Continuă» are focus", await p.evaluate(() => document.activeElement && document.activeElement.getAttribute("data-action") === "continue"));
+await p.keyboard.press("Enter"); await p.waitForTimeout(400);
+check("Enter trece mai departe", await p.evaluate(() => state.play.phase !== "reveal"));
+check("fără cereri de rețea", reqs.length === 0, reqs); check("fără erori JS", errs.length === 0, errs);
+await b.close(); console.log(`\n${ok} reușite, ${bad} eșuate`); process.exit(bad ? 1 : 0);

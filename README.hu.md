@@ -2,7 +2,7 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
-**Verzió:** 2.4.5 · **Utolsó frissítés:** 2026-12-13
+**Verzió:** 2.5.0 · **Utolsó frissítés:** 2026-12-13
 
 **Állapot:** stabil · **Offline:** teljes
 
@@ -21,6 +21,7 @@ Az Undava egy kvízjáték: saját kvízeket készíthetsz, és egyedül vagy ba
 ## Funkciók
 
 - **Játék:** kvíztár (bemutató kvízekkel), keresés és rendezés (Alapértelmezett, Név A-Z, Kérdések száma), **Egyéni** és **Váltakozó** játékmódok (több játékos ugyanazon az eszközön), a kérdések és a válaszlehetőségek keverése, a válaszok áttekintése a végén.
+- Hozzáférhetőség: Egyéni módban az eredményt (helyes / helytelen / lejárt az idő) a képernyőolvasók felolvassák, a billentyűfókusz pedig a Tovább gombra kerül, így az `Enter` továbblép.
 - **Személyes rekord** kvízenként (Egyéni mód): a legjobb pontszám helyben mentődik, és megjelenik a kvíz kártyáján; a végén „Új rekord!” jelenik meg, ha túlszárnyalod, a **Hibák ismétlése** gomb pedig csak azokat a kérdéseket játssza újra, amelyeken hibáztál (a rekord módosítása nélkül).
 - **Készítés:** kvízszerkesztő címmel és leírással, négy kérdéstípus — Feleletválasztós (4 válasz), Igaz / Hamis, Szabad válasz (elfogadott változatokkal), Numerikus (tűréssel) —, Normál vagy Dupla pontozás, kérdésenkénti időtartam, kérdések többszörözése.
 - Kvízek **importálása / exportálása** JSON-fájlként („Exportálás”, „Összes mentése”, „Importálás”), nyomtatás.
