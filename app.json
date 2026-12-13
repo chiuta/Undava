@@ -2,9 +2,9 @@
   "schema": 1,
   "slug": "undava",
   "name": "Undava",
-  "version": "2.4.4",
-  "updated": "2026-11-30",
-  "description": "Quiz fara frontiere — joc de tip Kahoot, single-file, offline, fara conturi, fara reclame, fara telemetrie.",
+  "version": "2.4.5",
+  "updated": "2026-12-13",
+  "description": "Undava (Quiz fără frontiere): joc de quiz în spiritul Kahoot, într-un singur fișier. Offline, fără conturi, fără reclame, fără telemetrie, în 8 limbi.",
   "egress": [],
   "permissions": [
     "clipboard",
@@ -15,8 +15,8 @@
   "storageKeys": [
     "undava.quiz_v1"
   ],
-  "sizeBytes": 1072141,
-  "sha256": "8c355570a41a86c735c877ac2c874439da82fff4021354f53b8244eae64665ee",
+  "sizeBytes": 1073152,
+  "sha256": "2d7494ce789eaa4e00ce7b7fd10a476c44c9065908471797110b701b5e03ea5d",
   "csp": {
     "present": true,
     "directives": {
