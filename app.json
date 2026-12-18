@@ -15,8 +15,8 @@
   "storageKeys": [
     "undava.quiz_v1"
   ],
-  "sizeBytes": 1073152,
-  "sha256": "2d7494ce789eaa4e00ce7b7fd10a476c44c9065908471797110b701b5e03ea5d",
+  "sizeBytes": 1104082,
+  "sha256": "374bffa2362144e23e1c8bdc8600b47199c47bac845edbcd32f7632994306b42",
   "csp": {
     "present": true,
     "directives": {
@@ -64,6 +64,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -73,7 +74,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -84,6 +85,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
