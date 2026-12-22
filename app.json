@@ -15,13 +15,13 @@
   "storageKeys": [
     "undava.quiz_v1"
   ],
-  "sizeBytes": 1105885,
-  "sha256": "36d649dd34021acb694c886287e901f30c59e9ec8c0b801ac1d719f994533899",
+  "sizeBytes": 1108323,
+  "sha256": "92f4184fa1a011e8044f6c3d7c4d808d2c22a2d38b4b6f823037438bcf845d5b",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'self'",
-      "script-src": "'self' sha256×8",
+      "script-src": "'self' sha256×9",
       "style-src": "'self' 'unsafe-inline'",
       "img-src": "'self' data:",
       "font-src": "'self'",
