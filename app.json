@@ -15,8 +15,8 @@
   "storageKeys": [
     "undava.quiz_v1"
   ],
-  "sizeBytes": 1109644,
-  "sha256": "c73230b3feaae775cc95c228d152b1ac32fdbccb35e01cda11c0560dcfbeb641",
+  "sizeBytes": 1109637,
+  "sha256": "bf9bde59467f6c0ec5b065e8c661c2476cb3cdd1f23499b7529d8056582d0a81",
   "csp": {
     "present": true,
     "directives": {
