@@ -6,6 +6,7 @@ Format: [SemVer](https://semver.org/lang/ro/) (MAJOR.MINOR.PATCH). Istoricul com
 
 - Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
 - Data afișată lângă versiune (în pagină / în copia de siguranță) rămăsese la o lansare veche: aliniată cu `last-updated`.
+- Ediția PHP (index.php): dacă pagina nu se descarcă la instalarea service worker-ului, instalarea eșuează și se reîncearcă, în loc să se activeze cu cache-ul gol.
 
 ## 2.4.4 — 2026-11-30
 

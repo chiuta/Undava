@@ -93,7 +93,7 @@ function qff_icon_svg($mask){
 function qff_sw_js(){ return <<<'SWJS'
 const C='qff-shell-v2';
 const SHELL=['./','?asset=manifest','?asset=icon'];
-self.addEventListener('install',e=>{ e.waitUntil(caches.open(C).then(c=>c.addAll(SHELL).catch(()=>{})).then(()=>self.skipWaiting())); });
+self.addEventListener('install',e=>{ e.waitUntil(caches.open(C).then(c=>c.add(SHELL[0]).then(()=>Promise.all(SHELL.slice(1).map(u=>c.add(u).catch(()=>{}))))).then(()=>self.skipWaiting())); });
 self.addEventListener('activate',e=>{ e.waitUntil(caches.keys().then(ks=>Promise.all(ks.map(k=>k===C?null:caches.delete(k)))).then(()=>self.clients.claim())); });
 self.addEventListener('fetch',e=>{
   const req=e.request; if(req.method!=='GET') return;
